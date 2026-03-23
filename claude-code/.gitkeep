@@ -1,0 +1,9 @@
+# Claude Code Skills
+
+此目录存放 Claude Code 使用的 skills。
+
+## 添加 Skill
+
+1. 创建以 skill 名称命名的文件夹
+2. 在文件夹中添加 `SKILL.md` 文件
+3. 可选添加 `scripts/`、`references/` 等子目录
